@@ -1,8 +1,6 @@
-<h1 align="center">Hi 👋 I'm Thanasan S.</h1>
-
-<h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Full-stack+Developer;UI+%2B+API%2C+end+to+end" alt="Full-stack Developer" />
-</h3>
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Hi, I'm Thanasan. Full-stack Developer" />
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Bangkok%2C%20Thailand-0A66C2?style=flat-square&logo=googlemaps&logoColor=white" alt="Bangkok, Thailand" />
